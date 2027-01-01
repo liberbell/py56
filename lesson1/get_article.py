@@ -7,3 +7,6 @@ article.download()
 article.parse()
 
 print(article.publish_date)
+print(article.authors)
+print(article.title)
+print(article.text)
