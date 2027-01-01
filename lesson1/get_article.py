@@ -6,4 +6,4 @@ article = Article(url, memoize_articles=False)
 article.download()
 article.parse()
 
-print(article)
+print(article.publish_date)
