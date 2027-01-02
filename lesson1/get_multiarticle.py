@@ -1,7 +1,7 @@
 from newspaper import Article
 import newspaper
 
-url = "https://diamond-rm.net/"
+url = "https://www.itmedia.co.jp/"
 
 website = newspaper.build(url, memoize_articles=False)
 
@@ -10,3 +10,4 @@ for article in website.articles:
     article.parse()
     
     print(article.title, article.url)
+    print(article.text)
