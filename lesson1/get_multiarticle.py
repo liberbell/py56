@@ -5,16 +5,21 @@ url = "https://www.itmedia.co.jp/"
 
 website = newspaper.build(url, memoize_articles=False)
 
+article_list = []
 i = 0
 for article in website.articles:
     article.download()
     article.parse()
     
-    print("Title: " ,article.title)
-    print("URL: ", article.url)
-    print(article.text, end="\n\n")
+    # print("Title: " ,article.title)
+    # print("URL: ", article.url)
+    # print(article.text, end="\n\n")
+    
+    article_list.append([str(i), article.title, article.url, article.text])
     
     if i > 9:
         break
     
     i += 1
+    
+print(article_list)
