@@ -1,5 +1,7 @@
 from newspaper import Article
 import newspaper
+import csv
+import datetime
 
 url = "https://www.itmedia.co.jp/"
 
@@ -22,4 +24,7 @@ for article in website.articles:
     
     i += 1
     
-print(article_list)
+# print(article_list)
+
+csv_header = ["Article Num", "Title", "URL", "Text"]
+csv_date = datetime.datetime.today().strftime()
