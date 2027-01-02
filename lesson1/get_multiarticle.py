@@ -32,3 +32,5 @@ csv_filename = "itmedia_" + csv_date + ".csv"
 
 with open(csv_filename, "w", errors="ignore") as f:
     writer = csv.writer(f, lineterminator="\n")
+    writer.writerow(csv_header)
+    writer.writerows(article_list)
