@@ -3,9 +3,9 @@ import newspaper
 
 url = "https://diamond-rm.net/"
 
-articles = newspaper.build(url, memoize_articles=False)
+website = newspaper.build(url, memoize_articles=False)
 
-for article in articles:
+for article in website.articles:
     article.download()
     article.parse()
     
