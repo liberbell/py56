@@ -27,4 +27,8 @@ for article in website.articles:
 # print(article_list)
 
 csv_header = ["Article Num", "Title", "URL", "Text"]
-csv_date = datetime.datetime.today().strftime()
+csv_date = datetime.datetime.today().strftime("%Y%m%d%H")
+csv_filename = "itmedia_" + csv_date + ".csv"
+
+with open(csv_filename, "w", errors="ignore") as f:
+    writer = csv.writer(f, lineterminator="\n")
